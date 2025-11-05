@@ -1,0 +1,17 @@
+# Variables de entorno
+.env
+
+
+# Base de datos SQLite (si quieres)
+*.sqlite
+*.db
+
+# Logs
+npm-debug.log*
+
+
+# Dependencias
+node_modules/
+
+# Cloudinary (si subiste algo por error)
+uploads/
